@@ -6,11 +6,19 @@ University of Granada, Spain
 **Associate Professor and Statistical Analyst**  
 Universidad Industrial de Santander, Colombia
 
-[Professional website (English)](https://karlosmantilla.github.io/) |
-[Sitio profesional (Español)](https://karlosmantilla.github.io/spanish.html) |
 [LinkedIn](https://www.linkedin.com/in/carlos-alfonso-mantilla-duarte-7989b125/) |
 [ORCID](https://orcid.org/0000-0002-6349-1834) |
-[Google Scholar](https://scholar.google.com/citations?user=aYeu6rQAAAAJ)
+[Google Scholar](https://scholar.google.com/citations?user=aYeu6rQAAAAJ) |
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=57217146910)
+
+## Professional Website and Portfolio
+
+| English | Español |
+|---|---|
+| [Professional Profile](https://karlosmantilla.github.io/) | [Perfil profesional](https://karlosmantilla.github.io/spanish.html) |
+| [Professional Portfolio](https://karlosmantilla.github.io/portfolio.html) | [Portafolio profesional](https://karlosmantilla.github.io/portafolio.html) |
+
+The professional portfolio presents selected research projects, methodological innovations, scientific computing developments, and interactive analytical solutions.
 
 ## Professional Profile
 
@@ -70,7 +78,7 @@ The repository documents the implementation in R of statistical procedures for t
 
 Its structure supports the traceability, transparency, and reproducibility of the analytical workflow.
 
-[Explore the repository](https://github.com/karlosmantilla/spatial3d-computational-support)
+[Explore the computational repository](https://github.com/karlosmantilla/spatial3d-computational-support)
 
 ### Fundamentals of Data Visualization and Storytelling
 
@@ -78,15 +86,29 @@ Computational and educational resources for the short course delivered at the 65
 
 The repository includes materials for Power BI, R, Python, and geographic information systems, together with datasets, templates, documentation, and resources for reproducible visual analysis.
 
-[Explore the repository](https://github.com/karlosmantilla/data-viz-storytelling-materials)
+[Explore the course materials and code](https://github.com/karlosmantilla/data-viz-storytelling-materials)
 
 ### Additional Statistical Computing Resources
 
 - [Spatial Models and Point Pattern Analysis](https://github.com/karlosmantilla/Modelos-Espaciales-Patrones-Puntuales-)
 - [Spatial Regression](https://github.com/karlosmantilla/Regresion-Espacial)
+- [Spatial Contiguity Analysis](https://github.com/karlosmantilla/contiguidades)
 - [Time Series Econometrics](https://github.com/karlosmantilla/eco_time_series)
 - [Panel Data Econometrics](https://github.com/karlosmantilla/panel)
 - [Statistical Inference](https://github.com/karlosmantilla/inferencia)
+
+## Selected Interactive Analytical Solutions
+
+The following projects demonstrate the application of statistical methodologies, data visualization, and business intelligence tools to institutional, scientific, educational, and public-sector contexts.
+
+| Project | Area of Application | Interactive Resource |
+|---|---|---|
+| UIS en Cifras | Institutional analytics, statistical indicators, and information auditing | [Explore dashboard](https://uis.edu.co/uis-cifras-es/) |
+| Characterization of Manifest Social Conflicts | Social Conflict Index, territorial and temporal analysis | [Explore dashboard](https://app.powerbi.com/view?r=eyJrIjoiNGQ0M2E2ZjUtMzQxNy00ODVmLTk1ZjMtYTJiYzMzZWE3ZDU3IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9) |
+| Global Participation in Statistics and Data Science Education — ICOTS 12 | Scientific participation and geographic and institutional analysis | [Explore dashboard](https://app.powerbi.com/view?r=eyJrIjoiODAxZTBhMjgtYjc5Ny00MDk2LTg2NTAtOTk5YThiMTBkOTdhIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9) |
+| Fundamentals of Data Visualization and Storytelling — ISI WSC 2025 | International statistical education and interactive visualization | [Explore dashboard](https://app.powerbi.com/view?r=eyJrIjoiYjJjYjMxZmMtYmI3Ny00OTcxLTg2M2MtNGI3ODFlYWNhNTViIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9) |
+
+Further descriptions of these projects, their methodological components, and my individual contributions are available in the [Professional Portfolio](https://karlosmantilla.github.io/portfolio.html).
 
 ## Selected Peer-Reviewed Scientific Publications
 
@@ -114,18 +136,32 @@ Updated publication records, citation indicators, and bibliometric information a
 - [ORCID](https://orcid.org/0000-0002-6349-1834)
 - [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57217146910)
 
-## Professional and Academic Links
-
-- [Professional website — English](https://karlosmantilla.github.io/)
-- [Sitio profesional — Español](https://karlosmantilla.github.io/spanish.html)
-- [LinkedIn](https://www.linkedin.com/in/carlos-alfonso-mantilla-duarte-7989b125/)
-- [GitHub repositories](https://github.com/karlosmantilla?tab=repositories)
-
 ## Professional Collaboration
 
-I am interested in collaborating on projects involving statistical and econometric consulting, methodological research, scientific computing, data analysis, business intelligence, and the development of reproducible analytical solutions.
+I am interested in collaborating on projects involving:
+
+- Statistical and econometric consulting.
+- Methodological research and innovation.
+- Statistical computing and reproducible research.
+- Spatial and spatiotemporal data analysis.
+- Design, development, and validation of statistical indicators.
+- Business intelligence and interactive analytical solutions.
+- Data visualization and communication of analytical results.
+- Specialized statistical and computational training.
+
+## Professional and Academic Links
+
+- [Professional profile — English](https://karlosmantilla.github.io/)
+- [Perfil profesional — Español](https://karlosmantilla.github.io/spanish.html)
+- [Professional portfolio — English](https://karlosmantilla.github.io/portfolio.html)
+- [Portafolio profesional — Español](https://karlosmantilla.github.io/portafolio.html)
+- [LinkedIn](https://www.linkedin.com/in/carlos-alfonso-mantilla-duarte-7989b125/)
+- [GitHub repositories](https://github.com/karlosmantilla?tab=repositories)
+- [ORCID](https://orcid.org/0000-0002-6349-1834)
+- [Google Scholar](https://scholar.google.com/citations?user=aYeu6rQAAAAJ)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57217146910)
 
 ## Contact
 
-- cmanduar@uis.edu.co
-- cmanduar@correo.uis.edu.co
+- **Universidad Industrial de Santander:** [cmanduar@correo.uis.edu.co](mailto:cmanduar@correo.uis.edu.co)
+- **Universidad de Granada:** [cmanduar@correo.ugr.es](mailto:cmanduar@correo.ugr.es)
