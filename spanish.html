@@ -1,22 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Carlos Alfonso Mantilla Duarte, doctor en Estadística Matemática y Aplicada. Consultoría estadística, econometría, ciencia de datos, estadística espacial, computación científica, R y Power BI." />
 
-  <title>Perfil profesional | Carlos Alfonso Mantilla Duarte (Español)</title>
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description"
+        content="Carlos Alfonso Mantilla Duarte, doctor en Estadística Matemática y Aplicada. Consultoría estadística, econometría, ciencia de datos, estadística espacial, computación científica, R y Power BI." />
+
+  <link rel="alternate" hreflang="en"
+        href="https://karlosmantilla.github.io/" />
+
+  <link rel="alternate" hreflang="es"
+        href="https://karlosmantilla.github.io/spanish.html" />
+
+  <title>Perfil profesional | Carlos Alfonso Mantilla Duarte</title>
 
   <style>
+
     :root {
       --primary: #002855;
       --secondary: #0056b3;
       --accent: #e9f0f8;
-      --text: #333;
+      --text: #333333;
       --muted: #5b6573;
       --bg: #f7f9fc;
       --white: #ffffff;
       --border: #d7dee8;
+      --focus: #e6a700;
     }
 
     * {
@@ -41,12 +55,12 @@
 
     header h1 {
       margin: 0;
-      font-size: 2.2rem;
+      font-size: clamp(1.9rem, 4vw, 2.4rem);
       line-height: 1.2;
     }
 
     .subtitle {
-      margin-top: 0.6rem;
+      margin-block-start: 0.6rem;
       font-size: 1.05rem;
       color: #dce6f2;
     }
@@ -58,35 +72,73 @@
       text-decoration: none;
     }
 
+    .top-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+      margin-block-start: 0.9rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 1rem;
+      margin-block-start: 0.8rem;
+    }
+
+    .contact-links a {
+      overflow-wrap: anywhere;
+    }
+
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-block-start: 1.5rem;
+    }
+
+    .site-nav a {
+      display: inline-block;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      color: #eaf1f8;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover {
+      background: rgba(255, 255, 255, 0.12);
+      text-decoration: underline;
+    }
+
+    .site-nav a[aria-current="page"] {
+      background: var(--white);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
     header a:hover,
     a:hover {
       text-decoration: underline;
     }
 
-    .top-links {
-      margin-top: 0.9rem;
-    }
-
-    nav {
-      margin-top: 1.2rem;
-    }
-
-    nav a {
-      display: inline-block;
-      padding: 0.45rem 0.8rem;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 999px;
-      color: #dce6f2;
+    a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 4px;
+      border-radius: 2px;
     }
 
     main {
       padding: 2rem 1.5rem 3rem;
-      max-width: 980px;
-      margin: auto;
+      max-inline-size: 980px;
+      margin-inline: auto;
     }
 
     section {
-      margin-bottom: 2rem;
+      margin-block-end: 2rem;
       background: var(--white);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -96,32 +148,31 @@
 
     h2 {
       color: var(--primary);
-      border-bottom: 2px solid #e6ebf2;
-      padding-bottom: 0.55rem;
-      margin-top: 0;
-      margin-bottom: 1rem;
+      border-block-end: 2px solid #e6ebf2;
+      padding-block-end: 0.55rem;
+      margin-block-start: 0;
+      margin-block-end: 1rem;
       font-size: 1.35rem;
     }
 
     h3 {
       color: var(--primary);
-      margin-bottom: 0.5rem;
+      margin-block-end: 0.5rem;
     }
 
     p {
-      margin-top: 0.6rem;
-      margin-bottom: 0.6rem;
+      margin-block: 0.6rem;
     }
 
     ul,
     ol {
-      padding-left: 1.25rem;
-      margin-top: 0.8rem;
-      margin-bottom: 0;
+      padding-inline-start: 1.25rem;
+      margin-block-start: 0.8rem;
+      margin-block-end: 0;
     }
 
     li {
-      margin-bottom: 0.7rem;
+      margin-block-end: 0.7rem;
     }
 
     a {
@@ -129,7 +180,7 @@
     }
 
     .hero-note {
-      max-width: 820px;
+      max-inline-size: 820px;
       margin: 1rem auto 0;
       color: #eaf1f8;
     }
@@ -140,18 +191,13 @@
       gap: 1.2rem;
     }
 
-    .tagline {
-      font-style: italic;
-      color: var(--muted);
-    }
-
     .pill-list {
       display: flex;
       flex-wrap: wrap;
       gap: 0.6rem;
-      padding-left: 0;
+      padding-inline-start: 0;
       list-style: none;
-      margin-top: 1rem;
+      margin-block-start: 1rem;
     }
 
     .pill-list li {
@@ -160,7 +206,7 @@
       border: 1px solid #c8d7ea;
       border-radius: 999px;
       padding: 0.45rem 0.85rem;
-      margin-bottom: 0;
+      margin-block-end: 0;
       font-size: 0.95rem;
     }
 
@@ -169,14 +215,65 @@
       font-size: 0.96rem;
     }
 
+    .tagline {
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--white);
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--primary);
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .button:hover {
+      background: var(--secondary);
+      text-decoration: underline;
+    }
+
+    .portfolio-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-block-start: 1.2rem;
+    }
+
+    .button-secondary {
+      color: var(--primary);
+      background: var(--white);
+      border-color: var(--border);
+    }
+
+    .button-secondary:hover {
+      background: var(--accent);
+    }
+
+    .site-footer {
+      background: var(--primary);
+      color: #dce6f2;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .site-footer a {
+      color: #dce6f2;
+    }
+
     @media (max-width: 768px) {
 
       .grid-2 {
         grid-template-columns: 1fr;
       }
 
-      header h1 {
-        font-size: 1.9rem;
+      header {
+        padding: 2rem 1rem;
       }
 
       main {
@@ -186,11 +283,16 @@
       section {
         padding: 1.2rem;
       }
+
     }
+
   </style>
+
 </head>
 
 <body>
+
+  <!-- ENCABEZADO -->
 
   <header>
 
@@ -205,28 +307,36 @@
       Power BI
     </p>
 
-    <p>
-      Correo electrónico: cmanduar@correo.uis.edu.co | cmanduar@correo.ugr.es
-    </p>
+    <div class="contact-links">
 
-    <p class="top-links">
+      <a href="mailto:cmanduar@correo.uis.edu.co">
+        cmanduar@correo.uis.edu.co
+      </a>
+
+      <a href="mailto:cmanduar@correo.ugr.es">
+        cmanduar@correo.ugr.es
+      </a>
+
+    </div>
+
+    <div class="top-links">
 
       <a href="https://www.linkedin.com/in/carlos-alfonso-mantilla-duarte-7989b125/"
-         target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+         target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
       <a href="https://github.com/karlosmantilla"
-         target="_blank" rel="noopener noreferrer">GitHub</a> |
+         target="_blank" rel="noopener noreferrer">GitHub</a>
 
       <a href="https://orcid.org/0000-0002-6349-1834"
-         target="_blank" rel="noopener noreferrer">ORCID</a> |
+         target="_blank" rel="noopener noreferrer">ORCID</a>
 
       <a href="https://scholar.google.com/citations?user=aYeu6rQAAAAJ"
-         target="_blank" rel="noopener noreferrer">Google Scholar</a> |
+         target="_blank" rel="noopener noreferrer">Google Scholar</a>
 
       <a href="https://www.scopus.com/authid/detail.uri?authorId=57217146910"
          target="_blank" rel="noopener noreferrer">Scopus</a>
 
-    </p>
+    </div>
 
     <p class="hero-note">
       Combino la investigación estadística rigurosa, la consultoría aplicada,
@@ -234,10 +344,20 @@
       complejos en información clara y útil para la toma de decisiones.
     </p>
 
-    <nav>
+    <nav class="site-nav" aria-label="Navegación principal">
+
+      <a href="spanish.html" aria-current="page">
+        Perfil profesional
+      </a>
+
+      <a href="portafolio.html">
+        Portafolio
+      </a>
+
       <a href="index.html" lang="en" hreflang="en">
         English version
       </a>
+
     </nav>
 
   </header>
@@ -308,6 +428,63 @@
 
     </section>
 
+    <!-- PORTAFOLIO PROFESIONAL -->
+
+    <section>
+
+      <h2>Portafolio profesional</h2>
+
+      <p>
+        Una selección de proyectos de investigación, innovaciones
+        metodológicas, desarrollos de computación científica y
+        soluciones analíticas interactivas que ilustran la aplicación
+        de metodologías estadísticas a problemas académicos,
+        institucionales y profesionales.
+      </p>
+
+      <ul>
+        <li>
+          Índices y medidas espaciales en tres dimensiones
+        </li>
+
+        <li>
+          Cartas de control bayesianas multivariadas para muestras unitarias
+        </li>
+
+        <li>
+          UIS en Cifras
+        </li>
+
+        <li>
+          Caracterización de conflictividades manifiestas
+        </li>
+
+        <li>
+          ICOTS 12: participación global en educación estadística
+          y ciencia de datos
+        </li>
+
+        <li>
+          ISI WSC 2025:
+          <span lang="en">Fundamentals of Data Visualization and Storytelling</span>
+        </li>
+      </ul>
+
+      <div class="portfolio-actions">
+
+        <a class="button" href="portafolio.html">
+          Explorar el portafolio profesional
+        </a>
+
+        <a class="button button-secondary"
+           href="portfolio.html" lang="en" hreflang="en">
+          Portfolio in English
+        </a>
+
+      </div>
+
+    </section>
+
     <!-- FORMACIÓN ACADÉMICA Y LÍNEAS DE INVESTIGACIÓN -->
 
     <div class="grid-2">
@@ -317,6 +494,7 @@
         <h2>Formación académica</h2>
 
         <ul>
+
           <li>
             Doctorado en Estadística Matemática y Aplicada –
             Universidad de Granada, España
@@ -336,6 +514,7 @@
             Economista –
             Universidad Industrial de Santander, Colombia
           </li>
+
         </ul>
 
       </section>
@@ -384,6 +563,13 @@
         Responsable del diseño, programación y auditoría de UIS en Cifras,
         sistema institucional de visualización y consulta interactiva
         de información estadística.
+      </p>
+
+      <p>
+        <a href="https://uis.edu.co/uis-cifras-es/"
+           target="_blank" rel="noopener noreferrer">
+          Explorar UIS en Cifras
+        </a>
       </p>
 
       <h3>Universidad Industrial de Santander</h3>
@@ -572,6 +758,13 @@
           <a href="https://github.com/karlosmantilla/Regresion-Espacial"
              target="_blank" rel="noopener noreferrer">
             Regresión espacial
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.com/karlosmantilla/contiguidades"
+             target="_blank" rel="noopener noreferrer">
+            Análisis de contigüidades espaciales
           </a>
         </li>
 
@@ -797,7 +990,7 @@
           </em>.
 
           <strong>Utopía y Praxis Latinoamericana</strong>,
-          25 (Special Edition 5).
+          25 (Edición especial 5).
 
           <a href="https://doi.org/10.5281/zenodo.3984208"
              target="_blank" rel="noopener noreferrer">DOI</a>
@@ -826,7 +1019,9 @@
 
       </ul>
 
-      <h3>Estadística aplicada a las ciencias de la salud e ingeniería biomédica</h3>
+      <h3>
+        Estadística aplicada a las ciencias de la salud e ingeniería biomédica
+      </h3>
 
       <ul>
 
@@ -974,19 +1169,22 @@
       </p>
 
       <p>
-        <strong>Contacto:</strong>
+        <strong>Contacto</strong>
       </p>
 
       <ul>
+
         <li>
-          <a href="mailto:cmanduar@uis.edu.co">
-            cmanduar@uis.edu.co
+          Universidad Industrial de Santander:
+          <a href="mailto:cmanduar@correo.uis.edu.co">
+            cmanduar@correo.uis.edu.co
           </a>
         </li>
 
         <li>
-          <a href="mailto:cmanduar@correo.uis.edu.co">
-            cmanduar@correo.uis.edu.co
+          Universidad de Granada:
+          <a href="mailto:cmanduar@correo.ugr.es">
+            cmanduar@correo.ugr.es
           </a>
         </li>
 
@@ -996,11 +1194,40 @@
             LinkedIn
           </a>
         </li>
+
       </ul>
+
+      <div class="portfolio-actions">
+
+        <a class="button" href="portafolio.html">
+          Consultar proyectos profesionales seleccionados
+        </a>
+
+      </div>
 
     </section>
 
   </main>
 
+  <!-- PIE DE PÁGINA -->
+
+  <footer class="site-footer">
+
+    <p>
+      Carlos Alfonso Mantilla Duarte
+    </p>
+
+    <p>
+      <a href="portafolio.html">Portafolio</a> |
+      <a href="index.html" lang="en" hreflang="en">English profile</a> |
+      <a href="https://github.com/karlosmantilla"
+         target="_blank" rel="noopener noreferrer">GitHub</a> |
+      <a href="https://orcid.org/0000-0002-6349-1834"
+         target="_blank" rel="noopener noreferrer">ORCID</a>
+    </p>
+
+  </footer>
+
 </body>
+
 </html>
