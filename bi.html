@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Business Intelligence and data visualization portfolio of Carlos Alfonso Mantilla Duarte.">
+<title>BI Portfolio | Carlos Alfonso Mantilla Duarte</title>
+<style>
+:root{color-scheme:light;--ink:#333333;--muted:#5b6573;--paper:#f7f9fc;--line:#d7dee8;--accent:#0056b3;--dark:#002855;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",sans-serif;line-height:1.5}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid #bc6700;outline-offset:3px}
+.skip{position:absolute;top:-8rem;left:1rem;background:white;padding:.75rem;z-index:5}.skip:focus{top:1rem}
+.wrap{width:min(100% - 3rem,94rem);margin-inline:auto}
+header{background:var(--dark);color:#fff;border-bottom:0}
+.top{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.15rem 0;border-bottom:1px solid #ffffff30}
+.brand{font-weight:650;font-size:1rem;letter-spacing:.01em}.platform{font-size:.85rem;color:#bed6dd}
+.hero{padding:2.75rem 0 3rem;display:flex;justify-content:space-between;align-items:end;gap:2rem}
+h1{font-size:clamp(2rem,1.15rem + 3vw,4rem);font-weight:700;letter-spacing:-.045em;line-height:1.08;margin:0 0 .7rem}
+.hero p{color:#d2e5ea;margin:0;font-size:1.05rem}.count{border-left:1px solid #ffffff40;padding-left:1.75rem;white-space:nowrap;color:#d2e5ea;font-size:.85rem}.count strong{display:block;font-size:2.15rem;color:#fff;line-height:1.1;font-weight:650}
+.layout{display:grid;grid-template-columns:minmax(15rem,19rem) minmax(0,1fr);align-items:start;gap:1.5rem;padding-block:1.75rem 2.5rem}
+.catalog{background:var(--white);padding:1.25rem;border:1px solid var(--line);border-radius:14px}
+.catalog h2{font-size:1.15rem;margin:0 0 1rem;letter-spacing:-.015em}
+.group+.group{border-top:1px solid var(--line);padding-top:1rem;margin-top:.8rem}
+.group h3{font-size:.75rem;color:var(--muted);font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
+.group ul{padding:0;list-style:none;margin:0}
+.report-link{display:block;min-height:2.75rem;padding:.7rem .7rem;color:var(--ink);border-radius:.35rem;text-decoration:none;font-size:.91rem;line-height:1.35;border-left:3px solid transparent}
+.report-link:hover{background:#f1f5fa}.report-link[aria-current="true"]{background:#e9f0f8;color:#002855;font-weight:700;border-color:var(--accent)}
+.viewer{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px}
+.viewer-intro{padding:1.6rem 1.65rem 1.35rem;border-bottom:1px solid var(--line)}
+.category{color:var(--accent);font-size:.76rem;text-transform:uppercase;font-weight:750;letter-spacing:.08em;margin:0 0 .65rem}
+.viewer h2{font-size:clamp(1.5rem,1.15rem + 1.2vw,2.3rem);letter-spacing:-.035em;line-height:1.15;margin:0 0 .6rem}
+.context{color:var(--muted);font-size:.88rem;margin:0 0 1rem;font-weight:600}
+.description{font-size:1rem;margin:.6rem 0 1.25rem;max-width:78ch}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.primary,.secondary{display:inline-flex;align-items:center;min-height:2.75rem;padding:.65rem .95rem;border-radius:.35rem;font-size:.88rem;font-weight:650;text-decoration:none}
+.primary{background:var(--accent);color:white}.primary:hover{background:#002855}
+.secondary{border:1px solid var(--line);color:var(--accent)}.secondary:hover{background:#e9f0f8}
+.frame-box{padding:1rem;background:#eaf0f3}
+iframe{display:block;width:100%;height:auto;aspect-ratio:600/373.5;border:0;background:white}
+.note{padding:1rem 1.65rem;color:var(--muted);font-size:.86rem;margin:0}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.85rem}
+footer p{margin:.35rem 0}
+[hidden]{display:none!important}
+@media(max-width:800px){.wrap{width:calc(100% - 2rem)}.hero{padding:2rem 0;align-items:start}.count{padding-left:1rem}.layout{grid-template-columns:1fr;gap:1rem;padding-block:1rem}.catalog{padding:1rem}.catalog nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem}.group+.group{border-top:0;padding-top:0;margin:0}.viewer-intro{padding:1.15rem}.frame-box{padding:.45rem}.note{padding:1rem}}
+@media(max-width:480px){.hero{display:block}.count{margin-top:1.25rem;border-left:0;padding-left:0}.count strong{display:inline;font-size:1.15rem;margin-right:.2rem}.top{align-items:start}.platform{font-size:.75rem}.catalog nav{display:block}.group+.group{border-top:1px solid var(--line);margin-top:.7rem;padding-top:.7rem}.report-link{padding:.65rem}.note{font-size:.8rem}}
+.site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding:0 0 1.5rem}.site-nav a{padding:.45rem .9rem;border:1px solid #ffffff4d;border-radius:999px;color:#eaf1f8;text-decoration:none}.site-nav a:hover{background:#ffffff1f;text-decoration:underline}.site-nav a[aria-current="page"]{background:white;color:var(--dark);font-weight:600}.site-nav a:focus-visible{outline-color:#e6a700}.hero{justify-content:center;text-align:center;align-items:center}.count{text-align:left}@media(max-width:480px){.count{text-align:center}}
+</style>
+<link rel="alternate" hreflang="en" href="https://karlosmantilla.github.io/bi.html">
+<link rel="alternate" hreflang="es" href="https://karlosmantilla.github.io/bi-es.html">
+</head>
+<body>
+<a class="skip" href="#report-title">Skip to selected dashboard</a>
+<header>
+<div class="wrap">
+<div class="top"><span class="brand">Carlos Alfonso Mantilla Duarte</span><span class="platform">Microsoft Power BI</span></div>
+<div class="hero"><div><h1>BI Portfolio</h1><p>Business Intelligence · Data visualization</p></div><div class="count"><strong>10</strong> interactive dashboards</div></div>
+<nav class="site-nav" aria-label="Main navigation"><a href="index.html">Professional profile</a><a href="portfolio.html">Portfolio</a><a href="bi.html" aria-current="page">BI Portfolio</a><a href="bi-es.html" lang="es" hreflang="es">Versión en español</a></nav>
+</div>
+</header>
+<main class="wrap layout">
+<aside class="catalog">
+<h2>Explore dashboards</h2>
+<nav aria-label="Dashboard catalogue"><section class="group"><h3>Data visualization training</h3><ul role="list"><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiYjJjYjMxZmMtYmI3Ny00OTcxLTg2M2MtNGI3ODFlYWNhNTViIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="visualizaciones">Visualization types by data type</a></li><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiNzhhMGFhNWUtODJkYS00NWQyLTliZGQtOWQzZWMwMTJlYWY2IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="miembros-isi">Composition of ISI membership</a></li><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiN2ZjNWUxMTgtNGU2MC00MjM1LWE0MzQtZWM0MWMzZTE2NzU4IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="ranking-qs">QS World Rankings</a></li></ul></section><section class="group"><h3>Scientific conferences</h3><ul role="list"><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiODAxZTBhMjgtYjc5Ny00MDk2LTg2NTAtOTk5YThiMTBkOTdhIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="icots12">ICOTS12 conference contributions</a></li></ul></section><section class="group"><h3>Educational analytics</h3><ul role="list"><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiNzFlNzFiMzItYzYzMC00MWVjLWE3OTMtMTcyNGI4MDQ0MDhmIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="clic">CLiC programme analytics</a></li></ul></section><section class="group"><h3>Applied research</h3><ul role="list"><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiNGQ0M2E2ZjUtMzQxNy00ODVmLTk1ZjMtYTJiYzMzZWE3ZDU3IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="conflictividad-social">Pilot study monitoring</a></li></ul></section><section class="group"><h3>Institutional analytics</h3><ul role="list"><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiMjg5MmJiNTEtOGI5My00N2NmLWI5NGMtNzM0MWZjMTYwYjEzIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="programas">Academic programmes</a></li><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiMmYwNjE4MjMtMDFlYS00ODVmLWE0OTgtMWE5ZGUzN2JhYmQ0IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="estudiantes">Student population composition</a></li><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiYjkzMjg0N2UtOTJiYS00MzAzLTg2ZGEtN2Q2ZjYzZGZkOWQ2IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="ingenierias">Geographic origins of engineering students</a></li><li><a class="report-link" href="https://app.powerbi.com/view?r=eyJrIjoiODdmZTY0YTEtNjhjYi00NzliLThhMmItNWNiYzM3YjliZTE3IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" data-report="indicadores">Institutional indicators (draft)</a></li></ul></section></nav>
+</aside>
+<article class="viewer" id="viewer">
+<div class="viewer-intro">
+<p id="category" class="category"></p>
+<h2 id="report-title" tabindex="-1">Interactive dashboard</h2>
+<p id="context" class="context"></p>
+<p id="description" class="description"></p>
+<div class="actions">
+<a id="open" class="primary" href="https://app.powerbi.com/view?r=eyJrIjoiYjJjYjMxZmMtYmI3Ny00OTcxLTg2M2MtNGI3ODFlYWNhNTViIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9" target="_blank" rel="noopener noreferrer">Open in Power BI ↗</a>
+<a id="source" class="secondary" target="_blank" rel="noopener noreferrer" hidden>Project website ↗</a>
+</div>
+</div>
+<div class="frame-box"><iframe id="report-frame" title="Interactive dashboard de Power BI" allow="fullscreen" allowfullscreen></iframe></div>
+<p class="note">If the dashboard does not load or is difficult to read, use “Open in Power BI”. An Internet connection is required.</p>
+<noscript><p class="note">Select a catalogue link to open a dashboard directly.</p></noscript>
+</article>
+</main>
+<footer><div class="wrap"><p><strong>Carlos Alfonso Mantilla Duarte</strong> · Business Intelligence portfolio</p><p>Carlos Alfonso Mantilla Duarte retains moral rights of authorship over the public institutional dashboards. Inclusion in this portfolio does not imply a transfer of rights.</p></div></footer>
+<script>
+const reports = {
+  "visualizaciones": {
+    "title": "Visualization types by data type",
+    "desc": "Selection of visual representations according to the nature of the data.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjJjYjMxZmMtYmI3Ny00OTcxLTg2M2MtNGI3ODFlYWNhNTViIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Data visualization training",
+    "context": "Fundamentals of Data Visualization and Storytelling",
+    "link": "https://www.isi-next.org/conferences/fundamentals-data-visualization-and-storytelling/"
+  },
+  "miembros-isi": {
+    "title": "Composition of ISI membership",
+    "desc": "Illustration of the International Statistical Institute membership composition using data available at the time of the course.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzhhMGFhNWUtODJkYS00NWQyLTliZGQtOWQzZWMwMTJlYWY2IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Data visualization training",
+    "context": "Fundamentals of Data Visualization and Storytelling",
+    "link": "https://www.isi-next.org/conferences/fundamentals-data-visualization-and-storytelling/"
+  },
+  "ranking-qs": {
+    "title": "QS World Rankings",
+    "desc": "Interactive visualization using open QS Rankings data available at the time of the course.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiN2ZjNWUxMTgtNGU2MC00MjM1LWE0MzQtZWM0MWMzZTE2NzU4IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Data visualization training",
+    "context": "Fundamentals of Data Visualization and Storytelling",
+    "link": "https://www.isi-next.org/conferences/fundamentals-data-visualization-and-storytelling/"
+  },
+  "icots12": {
+    "title": "ICOTS12 conference contributions",
+    "desc": "Interactive report on contributions to the 12th International Conference on Teaching Statistics.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODAxZTBhMjgtYjc5Ny00MDk2LTg2NTAtOTk5YThiMTBkOTdhIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Scientific conferences",
+    "context": "ICOTS12 — 12th International Conference on Teaching Statistics",
+    "link": ""
+  },
+  "clic": {
+    "title": "CLiC programme analytics",
+    "desc": "General dashboard for CLiC, a programme for inferential and critical reading that integrates citizenship competencies and quantitative reasoning through training, assessment and analytics. A dashboard was designed for each Colombian university served by the programme.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzFlNzFiMzItYzYzMC00MWVjLWE3OTMtMTcyNGI4MDQ0MDhmIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Educational analytics",
+    "context": "CLiC programme",
+    "link": "https://lecturaclic.com/"
+  },
+  "conflictividad-social": {
+    "title": "Pilot study monitoring",
+    "desc": "Dashboard tracking results during data collection for the pilot study of the Social Conflict Index.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGQ0M2E2ZjUtMzQxNy00ODVmLTk1ZjMtYTJiYzMzZWE3ZDU3IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Applied research",
+    "context": "Social Conflict Index",
+    "link": ""
+  },
+  "programas": {
+    "title": "Academic programmes",
+    "desc": "Institutional dashboard on academic programmes.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjg5MmJiNTEtOGI5My00N2NmLWI5NGMtNzM0MWZjMTYwYjEzIiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Institutional analytics",
+    "context": "Public institutional dashboards",
+    "link": ""
+  },
+  "estudiantes": {
+    "title": "Student population composition",
+    "desc": "Institutional dashboard on the composition of the student population.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmYwNjE4MjMtMDFlYS00ODVmLWE0OTgtMWE5ZGUzN2JhYmQ0IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Institutional analytics",
+    "context": "Public institutional dashboards",
+    "link": ""
+  },
+  "ingenierias": {
+    "title": "Geographic origins of engineering students",
+    "desc": "Visualization of the geographic origins of engineering students.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjkzMjg0N2UtOTJiYS00MzAzLTg2ZGEtN2Q2ZjYzZGZkOWQ2IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Institutional analytics",
+    "context": "Public institutional dashboards",
+    "link": ""
+  },
+  "indicadores": {
+    "title": "Institutional indicators (draft)",
+    "desc": "Draft institutional indicators dashboard.",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODdmZTY0YTEtNjhjYi00NzliLThhMmItNWNiYzM3YjliZTE3IiwidCI6IjJlZDU1NzRjLWY5YmEtNDQyNi05NjU4LWU0NzdhZDc0MzlkYiIsImMiOjR9",
+    "category": "Institutional analytics",
+    "context": "Public institutional dashboards",
+    "link": ""
+  }
+};
+const links = [...document.querySelectorAll('[data-report]')];
+const get = id => document.getElementById(id);
+const first = Object.keys(reports)[0];
+let current;
+function select(slug, moveFocus=false){
+  if(!Object.hasOwn(reports,slug)) slug=first;
+  const report=reports[slug];
+  if(current!==slug){
+    current=slug;
+    get('category').textContent=report.category;
+    get('report-title').textContent=report.title;
+    get('context').textContent=report.context;
+    get('description').textContent=report.desc;
+    get('open').href=report.url;
+    get('open').setAttribute('aria-label','Open in Power BI: '+report.title+' (new tab)');
+    const source=get('source');
+    source.hidden=!report.link;
+    if(report.link){
+      source.href=report.link;
+      source.textContent=report.category==='Data visualization training'?'Course website ↗':'CLiC programme ↗';
+    } else source.removeAttribute('href');
+    get('report-frame').title='Interactive dashboard: '+report.title;
+    get('report-frame').src=report.url;
+    links.forEach(a=>a.dataset.report===slug?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+    const language=document.querySelector('.site-nav [hreflang]');
+    language.href=(document.documentElement.lang==='en'?'bi-es.html':'bi.html')+'#'+slug;
+    document.title=report.title+' | BI Portfolio · Carlos Alfonso Mantilla Duarte';
+  }
+  if(moveFocus) get('report-title').focus();
+}
+links.forEach(a=>a.addEventListener('click',e=>{
+  if(e.button!==0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const slug=a.dataset.report;
+  if(location.hash!=='#'+slug)history.pushState(null,'','#'+slug);
+  select(slug,true);
+}));
+addEventListener('hashchange',()=>select(location.hash.slice(1)));
+addEventListener('popstate',()=>select(location.hash.slice(1)));
+select(location.hash.slice(1));
+</script>
+</body>
+</html>
