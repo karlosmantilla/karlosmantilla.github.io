@@ -72,19 +72,24 @@ header p { margin-bottom: .55rem }
 .identity { font-size: 1rem; margin-top: 1rem; border-top: 1px solid #54708d; padding-top: .55rem }
 .contact-links a { margin-inline-end: .5rem }
 .top-links { gap: 0 1rem }
-@media (min-width: 65em) {
+.portrait {
+  display: block;
+  width: min(100%, 16rem);
+  height: auto;
+  margin-block: 1.25rem;
+  border-radius: var(--radius);
+}
+@media (min-width: 50em) {
   .profile header {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    column-gap: 2rem;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    column-gap: var(--space);
   }
-  .profile header > :not(.identity) { grid-column: 1 }
-  .identity {
-    grid-area: 1 / 2 / 5 / 3;
+  .profile header > :not(.portrait) { grid-column: 1 }
+  .portrait {
+    grid-area: 1 / 2 / 6 / 3;
     align-self: center;
-    border: 0;
-    border-inline-start: 1px solid #54708d;
-    padding: 1rem 0 1rem 2rem;
+    width: 100%;
     margin: 0;
   }
 }
