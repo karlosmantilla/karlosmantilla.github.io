@@ -19,295 +19,35 @@
 
   <title>Professional Profile | Carlos Alfonso Mantilla Duarte</title>
 
-  <style>
-
-    :root {
-      --primary: #002855;
-      --secondary: #0056b3;
-      --accent: #e9f0f8;
-      --text: #333333;
-      --muted: #5b6573;
-      --bg: #f7f9fc;
-      --white: #ffffff;
-      --border: #d7dee8;
-      --focus: #e6a700;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    header {
-      background: var(--primary);
-      color: var(--white);
-      padding: 2.5rem 1.5rem;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: clamp(1.9rem, 4vw, 2.4rem);
-      line-height: 1.2;
-    }
-
-    .subtitle {
-      margin-block-start: 0.6rem;
-      font-size: 1.05rem;
-      color: #dce6f2;
-    }
-
-    header p,
-    header a {
-      margin: 0.3rem 0;
-      color: #dce6f2;
-      text-decoration: none;
-    }
-
-    .top-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.9rem;
-      margin-block-start: 0.9rem;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem 1rem;
-      margin-block-start: 0.8rem;
-    }
-
-    .contact-links a {
-      overflow-wrap: anywhere;
-    }
-
-    .site-nav {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.6rem;
-      margin-block-start: 1.5rem;
-    }
-
-    .site-nav a {
-      display: inline-block;
-      padding: 0.45rem 0.9rem;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      border-radius: 999px;
-      color: #eaf1f8;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover {
-      background: rgba(255, 255, 255, 0.12);
-      text-decoration: underline;
-    }
-
-    .site-nav a[aria-current="page"] {
-      background: var(--white);
-      color: var(--primary);
-      font-weight: 600;
-    }
-
-    header a:hover,
-    a:hover {
-      text-decoration: underline;
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 4px;
-      border-radius: 2px;
-    }
-
-    main {
-      padding: 2rem 1.5rem 3rem;
-      max-inline-size: 980px;
-      margin-inline: auto;
-    }
-
-    section {
-      margin-block-end: 2rem;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.5rem;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
-    }
-
-    h2 {
-      color: var(--primary);
-      border-block-end: 2px solid #e6ebf2;
-      padding-block-end: 0.55rem;
-      margin-block-start: 0;
-      margin-block-end: 1rem;
-      font-size: 1.35rem;
-    }
-
-    h3 {
-      color: var(--primary);
-      margin-block-end: 0.5rem;
-    }
-
-    p {
-      margin-block: 0.6rem;
-    }
-
-    ul,
-    ol {
-      padding-inline-start: 1.25rem;
-      margin-block-start: 0.8rem;
-      margin-block-end: 0;
-    }
-
-    li {
-      margin-block-end: 0.7rem;
-    }
-
-    a {
-      color: var(--secondary);
-    }
-
-    .hero-note {
-      max-inline-size: 820px;
-      margin: 1rem auto 0;
-      color: #eaf1f8;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.2rem;
-    }
-
-    .pill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      padding-inline-start: 0;
-      list-style: none;
-      margin-block-start: 1rem;
-    }
-
-    .pill-list li {
-      background: var(--accent);
-      color: var(--primary);
-      border: 1px solid #c8d7ea;
-      border-radius: 999px;
-      padding: 0.45rem 0.85rem;
-      margin-block-end: 0;
-      font-size: 0.95rem;
-    }
-
-    .meta {
-      color: var(--muted);
-      font-size: 0.96rem;
-    }
-
-    .tagline {
-      font-style: italic;
-      color: var(--muted);
-    }
-
-    .button {
-      display: inline-block;
-      background: var(--primary);
-      color: var(--white);
-      padding: 0.6rem 1rem;
-      border: 1px solid var(--primary);
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .button:hover {
-      background: var(--secondary);
-      text-decoration: underline;
-    }
-
-    .portfolio-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-block-start: 1.2rem;
-    }
-
-    .button-secondary {
-      color: var(--primary);
-      background: var(--white);
-      border-color: var(--border);
-    }
-
-    .button-secondary:hover {
-      background: var(--accent);
-    }
-
-    .site-footer {
-      background: var(--primary);
-      color: #dce6f2;
-      text-align: center;
-      padding: 1.5rem;
-      font-size: 0.9rem;
-    }
-
-    .site-footer a {
-      color: #dce6f2;
-    }
-
-    @media (max-width: 768px) {
-
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-
-      header {
-        padding: 2rem 1rem;
-      }
-
-      main {
-        padding: 1.25rem 1rem 2rem;
-      }
-
-      section {
-        padding: 1.2rem;
-      }
-
-    }
-
-  </style>
+  <link rel="stylesheet" href="site.css">
 
 </head>
 
-<body>
+<body id="top" class="profile">
+  <a class="skip" href="#main">Skip to content</a>
 
   <!-- PAGE HEADER -->
 
+  <div class="bar"><nav class="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Profile</a>
+    <a href="#research">Research</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="bi.html">BI Portfolio</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#contact">Contact</a>
+    <a href="spanish.html" lang="es" hreflang="es">Español</a></nav></div>
   <header>
 
     <h1>Carlos Alfonso Mantilla Duarte</h1>
 
-    <p class="subtitle">
-      PhD in Mathematical and Applied Statistics |
-      Economist |
-      Data Science |
-      Econometrics &amp; Spatial Statistics |
-      R |
-      Power BI
-    </p>
+    <p class="subtitle">PhD in Mathematical and Applied Statistics</p>
+    <p class="fields">Economist · Data Science · Econometrics &amp; Spatial Statistics · R · Power BI</p>
 
-    <div class="contact-links">
+    <p class="hero-note">
+      I combine rigorous statistical research, applied consulting,
+      computational development, and teaching to transform complex data
+      into clear information for decision-making.
+    </p>
+    <div class="identity"><div class="contact-links">
 
       <a href="mailto:cmanduar@correo.uis.edu.co">
         cmanduar@correo.uis.edu.co
@@ -337,40 +77,20 @@
          target="_blank" rel="noopener noreferrer">Scopus</a>
 
     </div>
-
-    <p class="hero-note">
-      I combine rigorous statistical research, applied consulting,
-      computational development, and teaching to transform complex data
-      into clear information for decision-making.
-    </p>
-
-    <nav class="site-nav" aria-label="Main navigation">
-
-      <a href="index.html" aria-current="page">
-        Professional profile
-      </a>
-
-      <a href="portfolio.html">
-        Portfolio
-      </a>
-
-      <a href="bi.html">
-        BI Portfolio
-      </a>
-
-      <a href="spanish.html" lang="es" hreflang="es">
-        Versión en español
-      </a>
-
-    </nav>
+    </div>
 
   </header>
+  <nav class="contents" aria-label="On this page"><a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#tools">Tools</a>
+    <a href="#development">Developments</a>
+    <a href="#publications">Publications</a></nav>
 
-  <main>
+  <main id="main" tabindex="-1">
 
     <!-- PROFESSIONAL PROFILE -->
 
-    <section>
+    <section id="profile">
 
       <h2>Professional Profile</h2>
 
@@ -432,7 +152,7 @@
 
     <!-- PROFESSIONAL PORTFOLIO -->
 
-    <section>
+    <section id="portfolio">
 
       <h2>Professional Portfolio</h2>
 
@@ -475,7 +195,7 @@
 
     <div class="grid-2">
 
-      <section>
+      <section id="education">
 
         <h2>Academic Background</h2>
 
@@ -505,7 +225,7 @@
 
       </section>
 
-      <section>
+      <section id="research">
 
         <h2>Research Areas</h2>
 
@@ -527,7 +247,7 @@
 
     <!-- PROFESSIONAL EXPERIENCE -->
 
-    <section>
+    <section id="experience">
 
       <h2>Professional Experience</h2>
 
@@ -609,7 +329,7 @@
 
     <!-- COMPUTATIONAL TOOLS -->
 
-    <section>
+    <section id="tools">
 
       <h2>Computational Tools and Technical Expertise</h2>
 
@@ -657,7 +377,7 @@
 
     <!-- SELECTED COMPUTATIONAL DEVELOPMENTS -->
 
-    <section>
+    <section id="development">
 
       <h2>Selected Computational Developments</h2>
 
@@ -784,7 +504,7 @@
 
     <!-- TEACHING AND ACADEMIC DEVELOPMENT -->
 
-    <section>
+    <section id="teaching">
 
       <h2>Teaching and Academic Development</h2>
 
@@ -823,7 +543,7 @@
 
     <!-- RESEARCH IMPACT -->
 
-    <section>
+    <section id="impact">
 
       <h2>Research Impact and Scientific Production</h2>
 
@@ -871,7 +591,7 @@
 
     <!-- SCIENTIFIC PUBLICATIONS -->
 
-    <section>
+    <section id="publications">
 
       <h2>Selected Peer-Reviewed Scientific Publications</h2>
 
@@ -892,7 +612,7 @@
             Stochastic Environmental Research and Risk Assessment
           </strong>, 39, 911–923.
 
-          <a href="https://doi.org/10.1007/s00477-024-02890-1"
+          <a href="https://doi.org/10.1007/s00477-024-02890-1" aria-label="DOI 10.1007/s00477-024-02890-1"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -915,7 +635,7 @@
           <strong>Arabian Journal for Science and Engineering</strong>,
           47, 11269–11278.
 
-          <a href="https://doi.org/10.1007/s13369-021-05997-7"
+          <a href="https://doi.org/10.1007/s13369-021-05997-7" aria-label="DOI 10.1007/s13369-021-05997-7"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -933,7 +653,7 @@
           <strong>Revista Fuentes, El Reventón Energético</strong>,
           14(1), 79–88.
 
-          <a href="https://doi.org/10.18273/revfue.v14n1-2016007"
+          <a href="https://doi.org/10.18273/revfue.v14n1-2016007" aria-label="DOI 10.18273/revfue.v14n1-2016007"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -957,7 +677,7 @@
             Journal of Open Innovation: Technology, Market, and Complexity
           </strong>, 10(1), 100229.
 
-          <a href="https://doi.org/10.1016/j.joitmc.2024.100229"
+          <a href="https://doi.org/10.1016/j.joitmc.2024.100229" aria-label="DOI 10.1016/j.joitmc.2024.100229"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -973,7 +693,7 @@
           <strong>Utopía y Praxis Latinoamericana</strong>,
           25 (Special Edition 5).
 
-          <a href="https://doi.org/10.5281/zenodo.3984208"
+          <a href="https://doi.org/10.5281/zenodo.3984208" aria-label="DOI 10.5281/zenodo.3984208"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -994,7 +714,7 @@
           <strong>Education and Information Technologies</strong>,
           25, 5703–5729.
 
-          <a href="https://doi.org/10.1007/s10639-020-10236-x"
+          <a href="https://doi.org/10.1007/s10639-020-10236-x" aria-label="DOI 10.1007/s10639-020-10236-x"
              target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
 
@@ -1043,7 +763,7 @@
 
     <!-- ADDITIONAL PUBLICATIONS -->
 
-    <section>
+    <section id="additional">
 
       <h2>Additional Publications</h2>
 
@@ -1135,7 +855,7 @@
 
     <!-- ACADEMIC AND PROFESSIONAL INTERESTS -->
 
-    <section>
+    <section id="interests">
 
       <h2>Academic and Professional Interests</h2>
 
@@ -1155,7 +875,7 @@
 
     <!-- PROFESSIONAL COLLABORATION -->
 
-    <section>
+    <section id="contact">
 
       <h2>Professional Collaboration</h2>
 
@@ -1222,8 +942,8 @@
          target="_blank" rel="noopener noreferrer">ORCID</a>
     </p>
 
-  </footer>
-
+  <a href="#top">Back to top</a>
+</footer>
 </body>
 
 </html>
